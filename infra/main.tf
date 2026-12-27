@@ -297,8 +297,6 @@ resource "aws_s3_bucket_public_access_block" "replica_log_bucket" {
   restrict_public_buckets = true
 }
 
-# checkov:skip=CKV_AWS_144: Bucket de log da replica não requer replicação cross-region.
-# Mesma razão arquitetural do log_bucket principal — logs são dados operacionais.
 resource "aws_s3_bucket_lifecycle_configuration" "replica_log_bucket" {
   provider = aws.replica
   bucket   = aws_s3_bucket.replica_log_bucket.id

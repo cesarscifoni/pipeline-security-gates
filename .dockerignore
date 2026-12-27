@@ -1,0 +1,13 @@
+.git
+.github/
+docs/
+infra/
+*.md
+LICENSE
+.env
+.env.*
+*.env
+*.tfstate*
+*.tfvars
+*.pem
+*.key
